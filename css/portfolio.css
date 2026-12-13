@@ -52,6 +52,8 @@
 .case[id="cmu"] .case__meta::before { content: "\e66a"; content: "\e66a" / ""; }
 .case[id="experiments"] .case__meta::before { content: "\ea4b"; content: "\ea4b" / ""; }
 .case[id="design-system"] .case__meta::before { content: "\e1bd"; content: "\e1bd" / ""; }
+.case[id="navigation"] .case__meta::before { content: "\e1bd"; content: "\e1bd" / ""; }
+.case[id="xps-build"] .case__meta::before { content: "\eb9b"; content: "\eb9b" / ""; }
 .case[id="ai-review"] .case__meta::before { content: "\f06c"; content: "\f06c" / ""; }
 .case[id="cms"] .case__meta::before { content: "\f0c5"; content: "\f0c5" / ""; }
 .case[id="summit"] .case__meta::before { content: "\f233"; content: "\f233" / ""; }
